@@ -1,13 +1,15 @@
 package com.tiendaverde.practicas;
 
 public class Caja {
+    private static final double TIPO_IVA = 0.21;
+
     public static void main(String[] args) {
-        double a = 2.5;
-        int b = 12;
-        double c = a * b;
-        double d = c * 0.21;
-        System.out.printf("Base: %.2f%n", c);
-        System.out.printf("IVA: %.2f%n", d);
-        System.out.printf("Total: %.2f%n", c + d);
+        double precioUnitario = 2.5;
+        int unidades = 12;
+        double base = precioUnitario * unidades;
+        double iva = base * TIPO_IVA;
+        System.out.printf("Base: %.2f%n", base);
+        System.out.printf("IVA: %.2f%n", iva);
+        System.out.printf("Total: %.2f%n", base + iva);
     }
 }

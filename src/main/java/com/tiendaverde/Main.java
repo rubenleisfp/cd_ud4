@@ -10,6 +10,6 @@ public class Main {
 
         // El último valor indica que el cliente es socio
         Pedido pedido = new Pedido("Ana", precios, cantidades, true);
-        pedido.imp();
+        pedido.imprimirPedido();
     }
 }
